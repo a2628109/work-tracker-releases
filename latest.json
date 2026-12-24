@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.50",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.50/work-tracker-v1.24.50.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.50/work-tracker-v1.24.50.zip",
-  "notes": "基线版本：双更新源发布前的最新稳定版",
+  "latest": "1.24.51",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.51/work-tracker-v1.24.51.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.51/work-tracker-v1.24.51.zip",
+  "notes": "新增启动引导页(正在启动请稍候)；新装默认不开机自启并首次询问；支持内网/GitHub双更新源与GitHub更新页入口",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
