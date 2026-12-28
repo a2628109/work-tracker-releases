@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.52",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.52/work-tracker-v1.24.52.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.52/work-tracker-v1.24.52.zip",
-  "notes": "修复月薪/入职日期/工时与布局参数重启后丢失；双击即弹解压启动图(白色对勾图标)；支持内网/GitHub双更新源；新装默认不开机自启并询问",
+  "latest": "1.24.53",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.53/work-tracker-v1.24.53.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.53/work-tracker-v1.24.53.zip",
+  "notes": "节点支持拖动排序并自动显示1/2/3序号；日报节点按录入顺序展示",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
