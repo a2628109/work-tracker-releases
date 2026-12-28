@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.53",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.53/work-tracker-v1.24.53.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.53/work-tracker-v1.24.53.zip",
-  "notes": "节点支持拖动排序并自动显示1/2/3序号；日报节点按录入顺序展示",
+  "latest": "1.24.54",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.54/work-tracker-v1.24.54.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.54/work-tracker-v1.24.54.zip",
+  "notes": "事项上标注「今日已写」：今天记过进展的事项会显示绿色标签，当日页顶部显示今日已写进展 X/Y 项；迷你窗和手机端同步显示",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
