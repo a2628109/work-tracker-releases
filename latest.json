@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.63",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.63/work-tracker-v1.24.63.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.63/work-tracker-v1.24.63.zip",
-  "notes": "修复：双屏拖动窗口拖到屏幕边缘会卡住、需要松开重按才能继续；现在一次按住即可跨屏自由拖动。",
+  "latest": "1.24.64",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.64/work-tracker-v1.24.64.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.64/work-tracker-v1.24.64.zip",
+  "notes": "新增「工作制度自动提醒」：团队页新增「制度」板块，可配置合同到期、每月安全检查频次、每周/每日固定动作（含 XDH、LWK）等规则；到点自动判定、发企业微信群提醒、登记台账与办结销号，并预留企业微信自建应用定向抄送配置位。",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
