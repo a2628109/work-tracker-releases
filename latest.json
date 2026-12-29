@@ -1,7 +1,7 @@
 {
-  "latest": "1.24.58",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.58/work-tracker-v1.24.58.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.58/work-tracker-v1.24.58.zip",
+  "latest": "1.24.59",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.59/work-tracker-v1.24.59.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.59/work-tracker-v1.24.59.zip",
   "notes": "升级为全新原生版（单文件约 7.6MB，启动更快、占用更低）：最小化到侧边竖条、迷你窗、托盘、团队协作、自动更新全部保留；迷你窗优化——长期工作卡片改为白底与今日事项统一，展开填写今日工作时整条合并成一张完整圆角卡片，去掉中间的分隔细线。升级后数据与设置全部保留。",
   "minVersion": "",
   "force": false,
