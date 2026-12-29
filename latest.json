@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.54",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.54/work-tracker-v1.24.54.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.54/work-tracker-v1.24.54.zip",
-  "notes": "事项上标注「今日已写」：今天记过进展的事项会显示绿色标签，当日页顶部显示今日已写进展 X/Y 项；迷你窗和手机端同步显示",
+  "latest": "1.24.55",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.55/work-tracker-v1.24.55.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.55/work-tracker-v1.24.55.zip",
+  "notes": "① 事项展开面板：没有领导指示或没有节点时不再显示对应区块（缺列时工作记录自动占满）；② 「记一笔今天的工作」去掉日期选择，固定记到今天；③ 点最小化改为收起到桌面右侧小竖条（显示今日待办数量，点一下恢复），不再缩进任务栏什么都看不到。",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
