@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.65",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.65/work-tracker-v1.24.65.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.65/work-tracker-v1.24.65.zip",
-  "notes": "工作制度自动提醒改版：制度规则全表单化自助配置（到期型/按次数达标/按固定周期），新增与修改制度都不用写代码；已登记事项可编辑；界面明确区分「制度清单定规矩、登记台账填实际数据、提醒记录看系统发了什么」；默认口径改为安全检查每月4次、车辆催办与合同周报每周一次、合同到期按到期日不固定提醒；超管周震拥有全部配置权限。",
+  "latest": "1.24.66",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.66/work-tracker-v1.24.66.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.66/work-tracker-v1.24.66.zip",
+  "notes": "修复与加固：制度/日报调度器改为『已过设定时间且当天未发』补发，服务器重启错过那一分钟也能补，跨天不补；过期提醒标为已过期未发送不再补发，失败最多重试3次；逾期未办结合同升级提醒不再误判过期；本地快照改为近48份+每日1份存30天；更新包校验下载字节数与MZ头，拒绝半截下载；发布链路改为只产原生单文件并强制校验版本号/产物/zip单条目。",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
