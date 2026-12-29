@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.61",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.61/work-tracker-v1.24.61.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.61/work-tracker-v1.24.61.zip",
-  "notes": "修复：日历格子底部有工作时日期数字高度不齐；团队协作页成员头部角色标签（组长/副组长/组员）起点对齐到同一条竖线，调休徽标不再挤偏角色标签。",
+  "latest": "1.24.62",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.62/work-tracker-v1.24.62.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.62/work-tracker-v1.24.62.zip",
+  "notes": "修复：迷你窗口工作条目较多时部分条目被压扁，副标题与长标题下半行被裁切；改为超出高度正常滚动、每条完整显示。",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
