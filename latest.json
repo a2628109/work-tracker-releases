@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.68",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.68/work-tracker-v1.24.68.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.68/work-tracker-v1.24.68.zip",
-  "notes": "制度工作自动出现在首页：桌面端、迷你窗、手机网页版「今天」页在今日工作/长期工作之后新增「制度工作」分组（仅本人未办结且进入提醒窗口），支持就地已办结，与团队→制度同步",
+  "latest": "1.24.69",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.69/work-tracker-v1.24.69.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.69/work-tracker-v1.24.69.zip",
+  "notes": "电脑端：制度工作移到左侧日历下方（原月薪位置），点左侧圆圈办结/再点撤销，当天保留可撤销，标题完整换行显示；下线月薪（已赚多少钱）功能；迷你窗同步圆圈办结",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
