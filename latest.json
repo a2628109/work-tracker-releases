@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.74",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.74/work-tracker-v1.24.74.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.74/work-tracker-v1.24.74.zip",
-  "notes": "领导指示卡片改窄（右露下一张提示可左右滑）；记一笔固定右上角；语音条改为「▶ 秒数″ + 转文字」",
+  "latest": "1.24.75",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.75/work-tracker-v1.24.75.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.75/work-tracker-v1.24.75.zip",
+  "notes": "全面复查修复：手机端回复指示后角标实时刷新、语音试听按钮状态复位；桌面端团队页紧急度属性修复、制度提醒设置保留已存@映射；孤儿上传清理脚本增强",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
