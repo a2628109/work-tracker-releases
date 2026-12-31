@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.71",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.71/work-tracker-v1.24.71.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.71/work-tracker-v1.24.71.zip",
-  "notes": "团队页领导指示折叠：未回复的直接显示、已回复只留最新一条并可展开全部历史；手机端事项详情与电脑端团队页同步优化",
+  "latest": "1.24.72",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.72/work-tracker-v1.24.72.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.72/work-tracker-v1.24.72.zip",
+  "notes": "语音指示改为窄语音条（播放 + 秒数 + 转文字），转写文字默认收起、点按钮展开/收起；手机端与电脑端同步",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
