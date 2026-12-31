@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.75",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.75/work-tracker-v1.24.75.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.75/work-tracker-v1.24.75.zip",
-  "notes": "全面复查修复：手机端回复指示后角标实时刷新、语音试听按钮状态复位；桌面端团队页紧急度属性修复、制度提醒设置保留已存@映射；孤儿上传清理脚本增强",
+  "latest": "1.24.76",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.76/work-tracker-v1.24.76.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.76/work-tracker-v1.24.76.zip",
+  "notes": "桌面端增强：指示一键「收到」、团队页发周报/导出CSV、逾期事项启动提醒、Ctrl+Alt+N 快速记一笔；后台桥接支持周报与导出",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
