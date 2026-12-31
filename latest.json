@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.76",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.76/work-tracker-v1.24.76.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.76/work-tracker-v1.24.76.zip",
-  "notes": "桌面端增强：指示一键「收到」、团队页发周报/导出CSV、逾期事项启动提醒、Ctrl+Alt+N 快速记一笔；后台桥接支持周报与导出",
+  "latest": "1.24.77",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.77/work-tracker-v1.24.77.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.77/work-tracker-v1.24.77.zip",
+  "notes": "专家团复查修复：IPC白名单补齐(桌面发周报/导出CSV按钮修复)、App逾期口径排除seriesId、Go路径防穿越加固",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
