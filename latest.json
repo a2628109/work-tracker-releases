@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.73",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.73/work-tracker-v1.24.73.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.73/work-tracker-v1.24.73.zip",
-  "notes": "修复已回复语音指示仍显示转写文字的问题：语音条默认只显示播放/秒数/转文字，点转文字才展开",
+  "latest": "1.24.74",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.74/work-tracker-v1.24.74.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.74/work-tracker-v1.24.74.zip",
+  "notes": "领导指示卡片改窄（右露下一张提示可左右滑）；记一笔固定右上角；语音条改为「▶ 秒数″ + 转文字」",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
