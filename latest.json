@@ -1,8 +1,8 @@
 {
-  "latest": "1.24.67",
-  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.67/work-tracker-v1.24.67.exe",
-  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.67/work-tracker-v1.24.67.zip",
-  "notes": "制度提醒按月扩展：每2个月/每季/每半年/每年/指定月份，支持提前N天开始提醒、未办结每天续提醒直到点已办结；新增周震岗位10条固定节点型制度（不含每天处理与轮值设备调试）",
+  "latest": "1.24.68",
+  "url": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.68/work-tracker-v1.24.68.exe",
+  "packageUrl": "https://github.com/a2628109/work-tracker-releases/releases/download/v1.24.68/work-tracker-v1.24.68.zip",
+  "notes": "制度工作自动出现在首页：桌面端、迷你窗、手机网页版「今天」页在今日工作/长期工作之后新增「制度工作」分组（仅本人未办结且进入提醒窗口），支持就地已办结，与团队→制度同步",
   "minVersion": "",
   "force": false,
   "releasePageUrl": "https://github.com/a2628109/work-tracker-releases/releases/latest"
